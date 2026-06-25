@@ -6,6 +6,10 @@ Recipe Finder is a responsive web application built using HTML, CSS, and JavaScr
 
 Users can search for recipes by meal name and instantly access ingredients, cooking instructions, meal images, and other useful details.
 
+## Live link:
+
+link: https://recipe-finder-sable-seven.vercel.app/
+
 ## Features
 
 * Search recipes by meal name
